@@ -1,11 +1,11 @@
 {
   "name": "Cyber Tetris",
   "short_name": "CyberTetris",
-  "description": "Cyberpunk Tetris game with leaderboard, player profiles, and Raspberry Pi support.",
+  "description": "Springtime Cyber Tetris arcade with a hidden Easter egg hunt, leaderboard, and player profiles.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#070a0d",
-  "theme_color": "#0b1217",
+  "background_color": "#fff8e9",
+  "theme_color": "#183c31",
   "icons": [
     {
       "src": "/favicon.svg",

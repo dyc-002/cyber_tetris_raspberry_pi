@@ -1,44 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
-  <title id="title">Cyber Tetris</title>
-  <desc id="desc">Cyberpunk Tetris game promotional artwork with a neon grid and leaderboard text.</desc>
+  <title id="title">The Great Easter Egg Drop — Cyber Tetris</title>
+  <desc id="desc">Springtime Cyber Tetris artwork with pastel eggs, a garden, and the message Spring into the stack.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
-      <stop offset="0%" stop-color="#070d12"/>
-      <stop offset="100%" stop-color="#0d1d22"/>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#fff8e9"/>
+      <stop offset="100%" stop-color="#e8f4dc"/>
     </linearGradient>
-    <linearGradient id="neon" x1="0" x2="1">
-      <stop offset="0%" stop-color="#39e6a5"/>
-      <stop offset="100%" stop-color="#5ae5ff"/>
+    <linearGradient id="eggPink" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#ffd6d7"/>
+      <stop offset="100%" stop-color="#e899ad"/>
     </linearGradient>
+    <linearGradient id="eggLilac" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#e3d8fb"/>
+      <stop offset="100%" stop-color="#b39bd9"/>
+    </linearGradient>
+    <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#719d72" opacity=".22"/>
+    </pattern>
   </defs>
-  <rect width="1200" height="630" fill="url(#bg)"/>
-  <g opacity="0.24">
-    <path d="M0 90h1200M0 220h1200M0 350h1200M0 480h1200" stroke="#39e6a5" stroke-width="1"/>
-    <path d="M180 0v630M360 0v630M540 0v630M720 0v630M900 0v630M1080 0v630" stroke="#39e6a5" stroke-width="1"/>
+  <rect width="1200" height="630" fill="url(#sky)"/>
+  <rect width="1200" height="630" fill="url(#dots)"/>
+  <circle cx="1000" cy="110" r="66" fill="#f3ce73" opacity=".72"/>
+  <path d="M0 480c175-70 290-62 460 0s290 72 430 4 220-61 310-26v172H0Z" fill="#cfe2b8"/>
+  <path d="M0 530c172-53 308-23 465 31s283 35 428-12 220-44 307-15v96H0Z" fill="#a9ce9d"/>
+  <g transform="translate(110 152)">
+    <rect x="-18" y="-44" width="590" height="334" rx="34" fill="#fffdf6" opacity=".77"/>
+    <text x="0" y="38" fill="#497b58" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" letter-spacing="7">CYBER TETRIS PRESENTS</text>
+    <text x="-5" y="145" fill="#183c31" font-family="Arial,Helvetica,sans-serif" font-size="82" font-weight="900" letter-spacing="-2">SPRING INTO</text>
+    <text x="-5" y="230" fill="#7b63a5" font-family="Arial,Helvetica,sans-serif" font-size="92" font-weight="900" letter-spacing="-2">THE STACK.</text>
+    <text x="0" y="277" fill="#63766b" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" letter-spacing="3">THE GREAT EASTER EGG DROP • PLAY NOW</text>
   </g>
-  <circle cx="930" cy="160" r="120" fill="#39e6a5" opacity="0.12"/>
-  <circle cx="230" cy="470" r="160" fill="#5ae5ff" opacity="0.08"/>
-  <g transform="translate(120 120)">
-    <text x="0" y="140" fill="#edf5f7" font-size="86" font-weight="900" letter-spacing="8">CYBER</text>
-    <text x="0" y="220" fill="url(#neon)" font-size="104" font-weight="900" letter-spacing="6">TETRIS</text>
-    <text x="0" y="290" fill="#9fb3b9" font-size="28" letter-spacing="6">ARCADE • LEADERBOARD • PROFILE</text>
-    <rect x="0" y="330" width="520" height="10" rx="5" fill="#39e6a5" opacity="0.8"/>
+  <g opacity=".95">
+    <path d="M808 475c-8-92 10-154 31-205M1072 490c3-93-16-151-35-216M946 480c3-86 2-147-3-220" fill="none" stroke="#548953" stroke-linecap="round" stroke-width="9"/>
+    <path d="M841 350c-39-55-80-41-79 4 27 22 55 18 79-4ZM1046 350c38-58 81-43 79 4-28 22-56 17-79-4ZM964 365c-34-49-69-35-68 5 24 19 48 15 68-5Z" fill="#77aa72"/>
+    <ellipse cx="842" cy="447" rx="52" ry="69" transform="rotate(-16 842 447)" fill="url(#eggPink)" stroke="#fffdf6" stroke-width="5"/>
+    <ellipse cx="1038" cy="429" rx="49" ry="66" transform="rotate(13 1038 429)" fill="url(#eggLilac)" stroke="#fffdf6" stroke-width="5"/>
+    <ellipse cx="947" cy="438" rx="53" ry="72" fill="#ffe89b" stroke="#fffdf6" stroke-width="5"/>
+    <path d="M795 447q47 20 94-1M989 429q48 19 98-3M896 438q51 20 102 0" fill="none" stroke="#fffdf6" stroke-linecap="round" stroke-width="10"/>
   </g>
-  <g transform="translate(790 165)">
-    <rect x="0" y="0" width="220" height="220" rx="18" fill="#0d1c22" stroke="#39e6a5" stroke-width="2"/>
-    <g fill="#39e6a5">
-      <rect x="26" y="26" width="42" height="42" rx="6"/>
-      <rect x="68" y="26" width="42" height="42" rx="6"/>
-      <rect x="110" y="26" width="42" height="42" rx="6"/>
-      <rect x="152" y="26" width="42" height="42" rx="6"/>
-      <rect x="26" y="68" width="42" height="42" rx="6"/>
-      <rect x="68" y="68" width="42" height="42" rx="6"/>
-      <rect x="110" y="68" width="42" height="42" rx="6"/>
-      <rect x="26" y="110" width="42" height="42" rx="6"/>
-      <rect x="68" y="110" width="42" height="42" rx="6"/>
-      <rect x="152" y="110" width="42" height="42" rx="6"/>
-      <rect x="68" y="152" width="42" height="42" rx="6"/>
-      <rect x="110" y="152" width="42" height="42" rx="6"/>
-    </g>
+  <g fill="#fffdf6">
+    <path d="m728 142 6 16 16 6-16 6-6 16-6-16-16-6 16-6z"/>
+    <path d="m1104 236 4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/>
+    <circle cx="762" cy="250" r="5"/><circle cx="1127" cy="148" r="6"/>
+  </g>
+  <g fill="#e893a5">
+    <circle cx="798" cy="290" r="6"/><circle cx="1079" cy="285" r="6"/>
   </g>
 </svg>
