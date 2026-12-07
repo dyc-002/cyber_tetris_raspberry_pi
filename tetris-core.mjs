@@ -1,11 +1,11 @@
 export const PIECE_COLORS = [
-  '#39e6a5',
-  '#4ca3ff',
-  '#b47cff',
-  '#ff4f81',
-  '#ffc857',
-  '#55d6be',
-  '#ff7849'
+  '#e77843',
+  '#628b68',
+  '#c78355',
+  '#d45f48',
+  '#edbd5b',
+  '#9c7951',
+  '#a6a168'
 ];
 
 const SHAPES = [

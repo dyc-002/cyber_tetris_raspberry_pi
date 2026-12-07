@@ -1,11 +1,11 @@
 {
   "name": "Cyber Tetris",
   "short_name": "CyberTetris",
-  "description": "Springtime Cyber Tetris arcade with a hidden Easter egg hunt, leaderboard, and player profiles.",
+  "description": "A cozy autumn Cyber Tetris arcade with a hidden acorn hunt, leaderboard, and player profiles.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#fff8e9",
-  "theme_color": "#183c31",
+  "background_color": "#211710",
+  "theme_color": "#211710",
   "icons": [
     {
       "src": "/favicon.svg",

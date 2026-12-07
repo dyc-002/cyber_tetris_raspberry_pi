@@ -41,7 +41,7 @@ let animationFrameId = null;
 let combo = 0;
 let soundEnabled = true;
 let musicEnabled = true;
-let currentTheme = 'neon';
+let currentTheme = 'autumn';
 let touchActive = false;
 let savedState = null;
 let lastSfxAt = 0;
@@ -915,7 +915,7 @@ function endGame() {
   gameOverScore.textContent = score.toLocaleString();
   gameOverMessage.textContent = guest
     ? 'Guest mode is not saved, but the run was clean. Recalibrate and try again.'
-    : 'Your score has been registered. Re-enter the node and push higher.';
+    : 'Your score has been registered. Head back into the arcade and push higher.';
   gameOverOverlay.classList.remove('hidden');
 }
 
@@ -942,7 +942,7 @@ function startBootSequence() {
     if (progress >= 100) {
       bootProgressFill.style.width = '100%';
       bootStatusText.textContent = 'READY';
-      introStartBtn.textContent = 'ENTER NODE';
+      introStartBtn.textContent = 'ENTER THE ARCADE';
       introStartBtn.classList.add('press-start');
       introStartBtn.disabled = false;
       setTimeout(() => {
@@ -1047,7 +1047,7 @@ function drawMatrix(targetCtx, matrix, offsetX, offsetY, ghost = false) {
 
       targetCtx.fillStyle = ghost ? 'rgba(255,255,255,0.14)' : PIECE_COLORS[value - 1];
       targetCtx.fillRect(px * BLOCK, py * BLOCK, BLOCK, BLOCK);
-      targetCtx.strokeStyle = ghost ? 'rgba(255,255,255,0.18)' : '#07100d';
+      targetCtx.strokeStyle = ghost ? 'rgba(255,242,220,0.18)' : '#3a2418';
       targetCtx.lineWidth = 2;
       targetCtx.strokeRect(px * BLOCK, py * BLOCK, BLOCK, BLOCK);
     });
@@ -1055,7 +1055,7 @@ function drawMatrix(targetCtx, matrix, offsetX, offsetY, ghost = false) {
 }
 
 function drawBoard() {
-  ctx.fillStyle = '#05080a';
+  ctx.fillStyle = '#1a120e';
   ctx.fillRect(0, 0, COLS * BLOCK, ROWS * BLOCK);
 
   for (let y = 0; y < ROWS; y += 1) {
@@ -1065,7 +1065,7 @@ function drawBoard() {
 
       ctx.fillStyle = PIECE_COLORS[value - 1];
       ctx.fillRect(x * BLOCK, y * BLOCK, BLOCK, BLOCK);
-      ctx.strokeStyle = '#06100c';
+      ctx.strokeStyle = '#3a2418';
       ctx.lineWidth = 2;
       ctx.strokeRect(x * BLOCK, y * BLOCK, BLOCK, BLOCK);
     }
@@ -1084,7 +1084,7 @@ function drawBoard() {
 
 function drawNext() {
   nextCtx.clearRect(0, 0, nextCanvas.width, nextCanvas.height);
-  nextCtx.fillStyle = '#05080a';
+  nextCtx.fillStyle = '#1a120e';
   nextCtx.fillRect(0, 0, nextCanvas.width, nextCanvas.height);
 
   if (!nextQueue.length) return;
@@ -1274,7 +1274,11 @@ function bindInputs() {
       playMusicLoop();
     }
   });
-  themeToggleBtn.addEventListener('click', () => { currentTheme = currentTheme === 'neon' ? 'arcade' : 'neon'; document.body.dataset.theme = currentTheme; themeToggleBtn.textContent = `THEME: ${currentTheme.toUpperCase()}`; });
+  themeToggleBtn.addEventListener('click', () => {
+    currentTheme = currentTheme === 'autumn' ? 'arcade' : 'autumn';
+    document.body.dataset.theme = currentTheme;
+    themeToggleBtn.textContent = currentTheme === 'arcade' ? 'THEME: CANDLELIGHT' : 'THEME: AUTUMN NIGHT';
+  });
 
   settingsBtn.addEventListener('click', openSettings);
   calibrationBtn.addEventListener('click', openCalibration);

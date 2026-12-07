@@ -3,24 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Cyber Tetris | The Great Easter Egg Drop</title>
-  <meta name="description" content="Hop into the spring season with Cyber Tetris: pastel power-ups, a colorful arcade, and a hidden Easter egg hunt.">
+  <title>Cyber Tetris | The Autumn Arcade</title>
+  <meta name="description" content="Settle into the autumn arcade. Stack glowing blocks, chase your high score, and discover a few hidden acorns along the way.">
   <meta name="keywords" content="Cyber Tetris, arcade game, puzzle game, cyberpunk Tetris, leaderboard, Raspberry Pi game, online Tetris">
   <meta name="author" content="Cyber Tetris">
-  <meta name="theme-color" content="#183c31">
+  <meta name="theme-color" content="#211710">
   <meta name="robots" content="noindex, nofollow">
   <link rel="canonical" href="http://localhost:3000/">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="manifest" href="site.webmanifest">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Cyber Tetris | The Great Easter Egg Drop">
-  <meta property="og:description" content="Hop into the spring season with pastel power-ups, a colorful arcade, and a hidden Easter egg hunt.">
+  <meta property="og:title" content="Cyber Tetris | The Autumn Arcade">
+  <meta property="og:description" content="Settle into the autumn arcade. Stack glowing blocks, chase your high score, and discover a few hidden acorns along the way.">
   <meta property="og:image" content="http://localhost:3000/og-image.svg">
   <meta property="og:url" content="http://localhost:3000/">
   <meta property="og:site_name" content="Cyber Tetris">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Cyber Tetris | The Great Easter Egg Drop">
-  <meta name="twitter:description" content="Hop into the spring season with pastel power-ups, a colorful arcade, and a hidden Easter egg hunt.">
+  <meta name="twitter:title" content="Cyber Tetris | The Autumn Arcade">
+  <meta name="twitter:description" content="Settle into the autumn arcade. Stack glowing blocks, chase your high score, and discover a few hidden acorns along the way.">
   <meta name="twitter:image" content="http://localhost:3000/og-image.svg">
   <script>
     if (new URLSearchParams(window.location.search).has('desktop')) {
@@ -31,81 +31,82 @@
 </head>
 <body>
   <header class="topbar">
-    <div class="brand">CYBER<span>TETRIS</span></div>
-    <a href="leaderboard.html">LEADERBOARD ↗</a>
+    <div class="brand">CYBER<span>TETRIS</span><small>AUTUMN EDITION</small></div>
+    <a href="leaderboard.html">AUTUMN LEADERBOARD <span aria-hidden="true">↗</span></a>
   </header>
 
   <div id="introScreen" class="intro-screen">
     <div class="intro-panel">
       <div class="intro-scanlines"></div>
       <div class="intro-glow"></div>
-      <p class="eyebrow">SPRING ARCADE • SEASONAL EVENT</p>
+      <p class="eyebrow">THE AUTUMN ARCADE • SEASONAL EVENT</p>
       <h2>CYBER<span>TETRIS</span></h2>
-      <p class="intro-copy">The garden is in bloom. Stack sweet, clear lines, and celebrate the season.</p>
+      <p class="intro-copy">The leaves are turning. Find a cozy corner, stack a few lines, and stay for one more round.</p>
       <div class="boot-status-wrap">
         <div class="boot-status-labels">
-          <span>SPRING INITIALIZATION</span>
-          <strong id="bootStatusText">WAKING THE GARDEN</strong>
+          <span>FALL INITIALIZATION</span>
+          <strong id="bootStatusText">WARMING UP THE ARCADE</strong>
         </div>
         <div class="boot-progress">
           <div id="bootProgressFill" class="boot-progress-fill"></div>
         </div>
       </div>
       <div class="intro-metrics">
-        <div><span>SEASON</span><strong>SPRING</strong></div>
+        <div><span>SEASON</span><strong>AUTUMN</strong></div>
         <div><span>GRID</span><strong>10x20</strong></div>
-        <div><span>STATUS</span><strong>IN BLOOM</strong></div>
+        <div><span>STATUS</span><strong>COZY &amp; READY</strong></div>
       </div>
-      <button id="introStartBtn" class="btn primary press-start">HOP INTO THE ARCADE</button>
+      <button id="introStartBtn" class="btn primary press-start">STEP INTO THE ARCADE</button>
     </div>
   </div>
 
   <main class="shell">
-    <section class="hero spring-hero">
+    <section class="hero autumn-hero">
       <div class="hero-copy">
-        <p class="eyebrow seasonal-eyebrow"><span class="eyebrow-sparkle">✿</span> THE GREAT EASTER EGG DROP <span class="eyebrow-sparkle">✿</span></p>
-        <h1>SPRING INTO<br><span>THE STACK.</span></h1>
-        <p class="intro">Fresh colors. Fast drops. A little springtime magic. Clear lines, chase your high score, and see what’s hiding in the garden.</p>
-        <div class="spring-pills">
-          <span>✿&nbsp; SPRING ARCADE</span>
-          <span>🥚&nbsp; HIDDEN EGG HUNT</span>
-          <span>♧&nbsp; HIGH-SCORE CHALLENGE</span>
+        <p class="eyebrow seasonal-eyebrow"><span class="eyebrow-sparkle" aria-hidden="true">✦</span> THE AUTUMN ARCADE <span class="eyebrow-sparkle" aria-hidden="true">✦</span></p>
+        <h1>FALL INTO<br><span>THE STACK.</span></h1>
+        <p class="intro">Crisp air. Golden light. One more round. Clear lines, climb the leaderboard, and see what’s tucked away in the grove.</p>
+        <div class="season-pills">
+          <span>✦&nbsp; AUTUMN ARCADE</span>
+          <span>🌰&nbsp; HIDDEN ACORN HUNT</span>
+          <span>↗&nbsp; HIGH-SCORE CHALLENGE</span>
         </div>
-        <a class="hero-cta" href="#authPanel">LET’S PLAY <span aria-hidden="true">↗</span></a>
+        <a class="hero-cta" href="#authPanel">FIND YOUR NEXT RUN <span aria-hidden="true">↗</span></a>
       </div>
 
-      <div class="spring-garden" aria-label="Illustration of a spring garden with colorful Easter eggs">
-        <div class="garden-sun"></div>
-        <div class="garden-cloud cloud-one"></div>
-        <div class="garden-cloud cloud-two"></div>
-        <div class="garden-hill hill-back"></div>
-        <div class="garden-hill hill-front"></div>
-        <div class="garden-flower flower-one"><i></i></div>
-        <div class="garden-flower flower-two"><i></i></div>
-        <div class="garden-flower flower-three"><i></i></div>
-        <span class="garden-butterfly butterfly-one" aria-hidden="true">✦</span>
-        <span class="garden-butterfly butterfly-two" aria-hidden="true">✧</span>
-        <button class="hunt-egg egg-one" data-egg="1" aria-label="Find Easter egg 1 of 3"><span></span></button>
-        <button class="hunt-egg egg-two" data-egg="2" aria-label="Find Easter egg 2 of 3"><span></span></button>
-        <button class="hunt-egg egg-three" data-egg="3" aria-label="Find Easter egg 3 of 3"><span></span></button>
-        <div class="egg-hunt-hint">
-          <span class="hunt-icon">🥚</span>
-          <span><strong>EGG HUNT</strong><small id="eggHuntStatus" aria-live="polite">Find all 3 hidden eggs</small></span>
-          <span class="hunt-count" id="eggHuntCount">0 / 3</span>
+      <div class="autumn-scene" aria-label="Illustration of a glowing autumn grove with hidden acorns">
+        <div class="grove-moon" aria-hidden="true"></div>
+        <div class="grove-cloud cloud-one" aria-hidden="true"></div>
+        <div class="grove-cloud cloud-two" aria-hidden="true"></div>
+        <div class="grove-hill hill-back" aria-hidden="true"></div>
+        <div class="grove-hill hill-front" aria-hidden="true"></div>
+        <div class="autumn-tree tree-one" aria-hidden="true"><i></i><b></b></div>
+        <div class="autumn-tree tree-two" aria-hidden="true"><i></i><b></b></div>
+        <div class="autumn-tree tree-three" aria-hidden="true"><i></i><b></b></div>
+        <span class="falling-leaf leaf-one" aria-hidden="true">✦</span>
+        <span class="falling-leaf leaf-two" aria-hidden="true">✦</span>
+        <span class="falling-leaf leaf-three" aria-hidden="true">✦</span>
+        <button class="hunt-acorn acorn-one" data-acorn="1" aria-label="Find hidden acorn 1 of 3" aria-pressed="false"><span></span></button>
+        <button class="hunt-acorn acorn-two" data-acorn="2" aria-label="Find hidden acorn 2 of 3" aria-pressed="false"><span></span></button>
+        <button class="hunt-acorn acorn-three" data-acorn="3" aria-label="Find hidden acorn 3 of 3" aria-pressed="false"><span></span></button>
+        <div class="acorn-hunt-hint">
+          <span class="hunt-icon" aria-hidden="true">🌰</span>
+          <span><strong>ACORN HUNT</strong><small id="acornHuntStatus" aria-live="polite">Find all 3 hidden acorns</small></span>
+          <span class="hunt-count" id="acornHuntCount">0 / 3</span>
         </div>
-        <div class="spring-confetti" id="springConfetti" aria-hidden="true"></div>
+        <div class="autumn-confetti" id="autumnConfetti" aria-hidden="true"></div>
       </div>
     </section>
 
     <section class="info-panel panel">
       <div class="info-header">
-        <p class="eyebrow">HOME</p>
-        <h2>How to play and how this game works</h2>
+        <p class="eyebrow">A LITTLE FIELD GUIDE</p>
+        <h2>Make yourself at home in the arcade</h2>
       </div>
 
       <div class="info-grid">
         <article class="info-card">
-          <h3>How to play</h3>
+          <h3>Settle in &amp; stack up</h3>
           <p>Stack falling blocks to complete full rows. Each completed row clears and increases your score, while the pace speeds up to keep the action intense.</p>
           <ul>
             <li>Move with A / D or the joystick</li>
@@ -116,13 +117,13 @@
         </article>
 
         <article class="info-card">
-          <h3>About the game</h3>
-          <p>Cyber Tetris was created as a cyber-themed arcade prototype using a browser-based game loop, custom UI styling, and a responsive score system designed for Raspberry Pi setups and modern web play.</p>
-          <p>It combines classic falling-block gameplay with a polished cyber security aesthetic and a live leaderboard for competitive replay.</p>
+          <h3>Made for cozy marathons</h3>
+          <p>A familiar falling-block favorite, wrapped in a warm seasonal arcade and built to run in your browser or on a Raspberry Pi.</p>
+          <p>Stay for the golden-hour glow; come back to see if you can beat your best.</p>
         </article>
 
         <article class="info-card">
-          <h3>Scoring & leaderboard</h3>
+          <h3>Keep your best close</h3>
           <p>Points are awarded for line clears and higher levels. Your best score is stored once you sign in, and the leaderboard ranks players by their top result.</p>
           <ul>
             <li>Score grows with clear count and level</li>
@@ -184,7 +185,7 @@
           <button id="pauseBtn" class="btn secondary small">PAUSE</button>
           <button id="musicToggleBtn" class="btn secondary small">MUSIC: ON</button>
           <button id="soundToggleBtn" class="btn secondary small">SFX: ON</button>
-          <button id="themeToggleBtn" class="btn secondary small">THEME: NEON</button>
+          <button id="themeToggleBtn" class="btn secondary small">THEME: AUTUMN NIGHT</button>
           <button id="settingsBtn" class="btn secondary small">KEYBINDS</button>
           <button id="calibrationBtn" class="btn secondary small">JOYSTICK CAL</button>
           <button id="fullscreenBtn" class="btn secondary small">FULL SCREEN</button>
@@ -305,24 +306,24 @@
 
   <script type="module" src="game.js"></script>
   <script>
-    const eggButtons = document.querySelectorAll('.hunt-egg');
-    const eggCount = document.getElementById('eggHuntCount');
-    const eggStatus = document.getElementById('eggHuntStatus');
-    const confetti = document.getElementById('springConfetti');
-    const foundEggs = new Set();
+    const acornButtons = document.querySelectorAll('.hunt-acorn');
+    const acornCount = document.getElementById('acornHuntCount');
+    const acornStatus = document.getElementById('acornHuntStatus');
+    const confetti = document.getElementById('autumnConfetti');
+    const foundAcorns = new Set();
 
-    eggButtons.forEach((egg) => {
-      egg.addEventListener('click', () => {
-        const eggId = egg.dataset.egg;
-        if (foundEggs.has(eggId)) return;
+    acornButtons.forEach((acorn) => {
+      acorn.addEventListener('click', () => {
+        const acornId = acorn.dataset.acorn;
+        if (foundAcorns.has(acornId)) return;
 
-        foundEggs.add(eggId);
-        egg.classList.add('found');
-        egg.setAttribute('aria-pressed', 'true');
-        eggCount.textContent = `${foundEggs.size} / 3`;
+        foundAcorns.add(acornId);
+        acorn.classList.add('found');
+        acorn.setAttribute('aria-pressed', 'true');
+        acornCount.textContent = `${foundAcorns.size} / 3`;
 
-        if (foundEggs.size === 3) {
-          eggStatus.textContent = 'Garden cleared! Happy Easter!';
+        if (foundAcorns.size === 3) {
+          acornStatus.textContent = 'All found! Happy fall!';
           confetti.classList.add('celebrating');
           for (let index = 0; index < 24; index += 1) {
             const piece = document.createElement('span');
@@ -332,7 +333,7 @@
             confetti.append(piece);
           }
         } else {
-          eggStatus.textContent = `${3 - foundEggs.size} more to find!`;
+          acornStatus.textContent = `${3 - foundAcorns.size} more to find!`;
         }
       });
     });
